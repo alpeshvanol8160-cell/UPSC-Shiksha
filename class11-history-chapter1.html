@@ -1,0 +1,658 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Writing and City Life | Class 11 History | UPSC Shiksha</title>
+<meta name="description" content="Class 11 History Chapter 1 Writing and City Life. Bilingual notes, Mesopotamia timeline, charts, revision and MCQ practice.">
+
+<style>
+:root{
+ --bg:#f3f6fc;--card:#fff;--text:#182235;--muted:#64748b;
+ --primary:#315efb;--soft:#eaf0ff;--border:#dfe6f0;
+ --green:#13865c;--orange:#e68a20;
+}
+body.dark{
+ --bg:#101827;--card:#1b2638;--text:#f1f5f9;--muted:#aab7ca;
+ --primary:#83a0ff;--soft:#273858;--border:#344258;
+}
+*{box-sizing:border-box}
+body{
+ margin:0;background:var(--bg);color:var(--text);
+ font-family:Arial,Helvetica,sans-serif;line-height:1.7;
+ transition:.25s;
+}
+header{
+ background:linear-gradient(125deg,#142d70,#315efb);
+ color:white;padding:22px 16px 35px;border-radius:0 0 25px 25px;
+}
+.top{
+ max-width:1000px;margin:auto;display:flex;
+ justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;
+}
+.brand{font-weight:bold;font-size:20px}
+.controls{display:flex;gap:8px}
+.controls button{
+ background:#ffffff22;border:1px solid #ffffff66;color:white;
+ padding:9px 12px;border-radius:9px;font-weight:bold;cursor:pointer;
+}
+.hero{max-width:1000px;margin:35px auto 0}
+.hero small{letter-spacing:1px;font-weight:bold}
+.hero h1{font-size:clamp(27px,5vw,43px);line-height:1.2;margin:12px 0}
+.hero p{max-width:700px;color:#e5ebff}
+.container{max-width:1000px;margin:22px auto;padding:0 14px}
+.stats{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:-8px;
+}
+.stat{
+ background:var(--card);padding:16px 10px;border-radius:15px;
+ text-align:center;box-shadow:0 5px 20px #0000000b;
+}
+.stat strong{display:block;font-size:23px;color:var(--primary)}
+.stat span{font-size:12px;color:var(--muted)}
+.card{
+ background:var(--card);border:1px solid var(--border);
+ border-radius:17px;padding:19px;margin:17px 0;
+ box-shadow:0 5px 20px #00000008;
+}
+h2{font-size:22px;margin:0 0 13px}
+h3{font-size:17px;margin:15px 0 7px}
+p{margin:8px 0}
+.muted{color:var(--muted)}
+.tag{
+ display:inline-block;background:var(--soft);color:var(--primary);
+ padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold;
+}
+.grid{
+ display:grid;grid-template-columns:repeat(2,1fr);gap:12px;
+}
+.topic{
+ background:var(--soft);padding:14px;border-radius:12px;
+ border-left:4px solid var(--primary);
+}
+.topic strong{display:block;margin-bottom:5px}
+.timeline{border-left:3px solid var(--primary);margin:15px 0 10px 8px;padding-left:20px}
+.event{position:relative;margin:0 0 20px}
+.event:before{
+ content:"";position:absolute;width:12px;height:12px;
+ border-radius:50%;background:var(--primary);left:-27.5px;top:7px;
+}
+.event strong{color:var(--primary)}
+.bar-row{margin:15px 0}
+.bar-label{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+.bar{height:12px;background:var(--soft);border-radius:20px;overflow:hidden;margin-top:5px}
+.fill{height:100%;background:linear-gradient(90deg,#315efb,#18b6a1);border-radius:20px}
+.note{
+ background:var(--soft);padding:13px;border-radius:12px;margin:12px 0;
+}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:11px;border:1px solid var(--border);text-align:left}
+th{background:var(--soft)}
+.table-wrap{overflow-x:auto}
+button.action{
+ border:0;background:var(--primary);color:white;padding:11px 16px;
+ border-radius:10px;font-weight:bold;cursor:pointer;margin:5px 4px 5px 0;
+}
+button.secondary{background:var(--soft);color:var(--text)}
+.question{
+ padding:14px 0;border-bottom:1px solid var(--border);
+}
+.question p{font-weight:bold}
+.option{
+ display:block;padding:10px;margin:7px 0;background:var(--soft);
+ border:1px solid var(--border);border-radius:9px;cursor:pointer;
+}
+.option input{margin-right:8px}
+.feedback{font-size:13px;margin-top:6px;font-weight:bold}
+.correct{color:#16a36d}
+.wrong{color:#e05252}
+.progress{
+ height:12px;background:var(--soft);border-radius:20px;overflow:hidden;
+}
+.progress div{height:100%;width:0;background:var(--green);transition:.3s}
+footer{text-align:center;color:var(--muted);padding:25px 12px;font-size:13px}
+@media(max-width:600px){
+ .grid{grid-template-columns:1fr}
+ .stats{gap:7px}
+ .stat strong{font-size:19px}
+ .card{padding:15px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="top">
+  <div class="brand">🇮🇳 UPSC Shiksha</div>
+  <div class="controls">
+   <button onclick="toggleLanguage()" id="langBtn">हिंदी</button>
+   <button onclick="toggleDark()">🌙 Dark</button>
+  </div>
+ </div>
+
+ <div class="hero">
+  <small id="eyebrow">CLASS 11 • HISTORY • CHAPTER 1</small>
+  <h1 id="mainTitle">Writing and City Life</h1>
+  <p id="heroDesc">Explore the emergence of cities, writing, trade and civilisation in ancient Mesopotamia.</p>
+  <span class="tag" style="background:#ffffff25;color:white">Themes in World History</span>
+ </div>
+</header>
+
+<main class="container">
+
+<div class="stats">
+ <div class="stat"><strong>01</strong><span id="s1">Chapter</span></div>
+ <div class="stat"><strong>20</strong><span id="s2">Practice MCQs</span></div>
+ <div class="stat"><strong>2</strong><span id="s3">Languages</span></div>
+</div>
+
+<section class="card">
+ <h2 data-en="📖 Chapter Overview" data-hi="📖 अध्याय का परिचय">📖 Chapter Overview</h2>
+ <p data-en="This chapter explores how cities developed in ancient Mesopotamia and how writing, trade, temples and organised administration shaped urban life."
+ data-hi="यह अध्याय बताता है कि प्राचीन मेसोपोटामिया में शहर कैसे विकसित हुए और लेखन, व्यापार, मंदिर तथा संगठित प्रशासन ने शहरी जीवन को कैसे आकार दिया।">
+ This chapter explores how cities developed in ancient Mesopotamia and how writing, trade, temples and organised administration shaped urban life.
+ </p>
+ <div class="grid">
+  <div class="topic">
+   <strong data-en="Mesopotamia" data-hi="मेसोपोटामिया">Mesopotamia</strong>
+   <span data-en="Land between two rivers" data-hi="दो नदियों के बीच की भूमि">Land between two rivers</span>
+  </div>
+  <div class="topic">
+   <strong data-en="Urbanisation" data-hi="नगरीकरण">Urbanisation</strong>
+   <span data-en="Growth of towns and cities" data-hi="कस्बों और शहरों का विकास">Growth of towns and cities</span>
+  </div>
+  <div class="topic">
+   <strong data-en="Cuneiform" data-hi="कीलाक्षर लिपि">Cuneiform</strong>
+   <span data-en="An early writing system" data-hi="प्राचीन लेखन प्रणाली">An early writing system</span>
+  </div>
+  <div class="topic">
+   <strong data-en="Trade" data-hi="व्यापार">Trade</strong>
+   <span data-en="Exchange of goods and resources" data-hi="वस्तुओं और संसाधनों का आदान-प्रदान">Exchange of goods and resources</span>
+  </div>
+ </div>
+</section>
+
+<section class="card">
+ <h2 data-en="1. The Land of Mesopotamia" data-hi="1. मेसोपोटामिया की भूमि">1. The Land of Mesopotamia</h2>
+
+ <p data-en="Mesopotamia was an ancient region located mainly between the Tigris and Euphrates rivers. Much of it lies in present-day Iraq."
+ data-hi="मेसोपोटामिया एक प्राचीन क्षेत्र था, जो मुख्य रूप से टिगरिस और यूफ्रेटीस नदियों के बीच स्थित था। इसका बड़ा भाग आज के इराक में आता है।">
+ Mesopotamia was an ancient region located mainly between the Tigris and Euphrates rivers. Much of it lies in present-day Iraq.
+ </p>
+
+ <div class="note">
+  <strong data-en="Important Fact" data-hi="महत्वपूर्ण तथ्य">Important Fact</strong>
+  <p data-en="The word Mesopotamia comes from Greek words meaning 'land between rivers'."
+  data-hi="मेसोपोटामिया शब्द यूनानी भाषा के उन शब्दों से बना है जिनका अर्थ है 'दो नदियों के बीच की भूमि'।">
+  The word Mesopotamia comes from Greek words meaning 'land between rivers'.
+  </p>
+ </div>
+
+ <h3 data-en="Major geographical features" data-hi="मुख्य भौगोलिक विशेषताएँ">Major geographical features</h3>
+ <ul>
+  <li data-en="The Tigris and Euphrates rivers supported agriculture." data-hi="टिगरिस और यूफ्रेटीस नदियों ने कृषि को सहारा दिया।">The Tigris and Euphrates rivers supported agriculture.</li>
+  <li data-en="Floodplains provided fertile soil." data-hi="नदियों के बाढ़ वाले मैदानों में उपजाऊ मिट्टी मिलती थी।">Floodplains provided fertile soil.</li>
+  <li data-en="The region had limited supplies of stone, metal and timber." data-hi="इस क्षेत्र में पत्थर, धातु और लकड़ी के संसाधन सीमित थे।">The region had limited supplies of stone, metal and timber.</li>
+  <li data-en="Trade helped people obtain materials from distant regions." data-hi="व्यापार से लोग दूर-दराज के क्षेत्रों से आवश्यक सामग्री प्राप्त करते थे।">Trade helped people obtain materials from distant regions.</li>
+ </ul>
+</section>
+
+<section class="card">
+ <h2 data-en="2. The Growth of Cities" data-hi="2. शहरों का विकास">2. The Growth of Cities</h2>
+
+ <p data-en="Agriculture produced food surpluses. This allowed some people to work as craft specialists, traders, builders and administrators instead of farming all the time."
+ data-hi="कृषि से आवश्यकता से अधिक भोजन पैदा होने लगा। इससे कुछ लोग खेती के अलावा शिल्पकार, व्यापारी, निर्माता और प्रशासक जैसे काम करने लगे।">
+ Agriculture produced food surpluses. This allowed some people to work as craft specialists, traders, builders and administrators instead of farming all the time.
+ </p>
+
+ <h3 data-en="Features of early cities" data-hi="प्रारंभिक शहरों की विशेषताएँ">Features of early cities</h3>
+ <ul>
+  <li data-en="Specialised occupations" data-hi="विशेषीकृत व्यवसाय">Specialised occupations</li>
+  <li data-en="Large public buildings and temples" data-hi="बड़ी सार्वजनिक इमारतें और मंदिर">Large public buildings and temples</li>
+  <li data-en="Trade and exchange networks" data-hi="व्यापार और विनिमय के नेटवर्क">Trade and exchange networks</li>
+  <li data-en="Organised administration" data-hi="संगठित प्रशासन">Organised administration</li>
+  <li data-en="Different social groups and occupations" data-hi="विभिन्न सामाजिक समूह और व्यवसाय">Different social groups and occupations</li>
+ </ul>
+
+ <div class="note">
+  <strong data-en="Remember" data-hi="याद रखें">Remember</strong>
+  <p data-en="Urbanisation was not simply an increase in population. It also involved new occupations, institutions, social relationships and systems of organisation."
+  data-hi="नगरीकरण केवल जनसंख्या बढ़ने का नाम नहीं था। इसमें नए व्यवसाय, संस्थाएँ, सामाजिक संबंध और संगठन की व्यवस्थाएँ भी शामिल थीं।">
+  Urbanisation was not simply an increase in population. It also involved new occupations, institutions, social relationships and systems of organisation.
+  </p>
+ </div>
+</section>
+
+<section class="card">
+ <h2 data-en="3. Temples and Administration" data-hi="3. मंदिर और प्रशासन">3. Temples and Administration</h2>
+
+ <p data-en="Temples were important institutions in Mesopotamian cities. They were religious centres and could also play an important role in managing land, resources, labour and economic activities."
+ data-hi="मेसोपोटामिया के शहरों में मंदिर महत्वपूर्ण संस्थाएँ थे। वे धार्मिक केंद्र थे और भूमि, संसाधनों, श्रम तथा आर्थिक गतिविधियों के प्रबंधन में भी भूमिका निभाते थे।">
+ Temples were important institutions in Mesopotamian cities. They were religious centres and could also play an important role in managing land, resources, labour and economic activities.
+ </p>
+
+ <h3 data-en="Role of temples" data-hi="मंदिरों की भूमिका">Role of temples</h3>
+ <ul>
+  <li data-en="Religious ceremonies and worship." data-hi="धार्मिक अनुष्ठान और पूजा।">Religious ceremonies and worship.</li>
+  <li data-en="Storage and distribution of goods in some contexts." data-hi="कुछ परिस्थितियों में वस्तुओं का भंडारण और वितरण।">Storage and distribution of goods in some contexts.</li>
+  <li data-en="Organisation of workers and resources." data-hi="श्रमिकों और संसाधनों का संगठन।">Organisation of workers and resources.</li>
+  <li data-en="Influence on the economic life of cities." data-hi="शहरों के आर्थिक जीवन पर प्रभाव।">Influence on the economic life of cities.</li>
+ </ul>
+</section>
+
+<section class="card">
+ <h2 data-en="4. The Importance of Trade" data-hi="4. व्यापार का महत्व">4. The Importance of Trade</h2>
+
+ <p data-en="Mesopotamia had rich agricultural land but lacked several raw materials. Long-distance trade connected its cities with other regions."
+ data-hi="मेसोपोटामिया में उपजाऊ कृषि भूमि थी, लेकिन कई कच्चे संसाधनों की कमी थी। दूर-दराज का व्यापार इसके शहरों को दूसरे क्षेत्रों से जोड़ता था।">
+ Mesopotamia had rich agricultural land but lacked several raw materials. Long-distance trade connected its cities with other regions.
+ </p>
+
+ <table>
+  <tr>
+   <th data-en="Material" data-hi="सामग्री">Material</th>
+   <th data-en="Why it mattered" data-hi="महत्व">Why it mattered</th>
+  </tr>
+  <tr>
+   <td data-en="Timber" data-hi="लकड़ी">Timber</td>
+   <td data-en="Construction and tools" data-hi="निर्माण और औजार">Construction and tools</td>
+  </tr>
+  <tr>
+   <td data-en="Stone" data-hi="पत्थर">Stone</td>
+   <td data-en="Buildings and objects" data-hi="इमारतें और वस्तुएँ">Buildings and objects</td>
+  </tr>
+  <tr>
+   <td data-en="Metals" data-hi="धातुएँ">Metals</td>
+   <td data-en="Tools and ornaments" data-hi="औजार और आभूषण">Tools and ornaments</td>
+  </tr>
+  <tr>
+   <td data-en="Agricultural products" data-hi="कृषि उत्पाद">Agricultural products</td>
+   <td data-en="Food and exchange" data-hi="भोजन और विनिमय">Food and exchange</td>
+  </tr>
+ </table>
+ <p class="muted" data-en="Trade routes linked Mesopotamia with areas such as Anatolia, Iran and the Persian Gulf region."
+ data-hi="व्यापार मार्ग मेसोपोटामिया को अनातोलिया, ईरान और फारस की खाड़ी के क्षेत्रों से जोड़ते थे।">
+ Trade routes linked Mesopotamia with areas such as Anatolia, Iran and the Persian Gulf region.
+ </p>
+</section>
+
+<section class="card">
+ <h2 data-en="5. The Invention of Writing" data-hi="5. लेखन कला का विकास">5. The Invention of Writing</h2>
+
+ <p data-en="As cities and economic activities became more complex, people needed ways to record goods, transactions, workers and decisions. Writing developed to meet such needs."
+ data-hi="जैसे-जैसे शहर और आर्थिक गतिविधियाँ जटिल हुईं, लोगों को वस्तुओं, लेन-देन, श्रमिकों और निर्णयों का रिकॉर्ड रखने की जरूरत पड़ी। इन जरूरतों के कारण लेखन का विकास हुआ।">
+ As cities and economic activities became more complex, people needed ways to record goods, transactions, workers and decisions. Writing developed to meet such needs.
+ </p>
+
+ <div class="grid">
+  <div class="topic">
+   <strong>Cuneiform</strong>
+   <span data-en="A wedge-shaped writing system used in Mesopotamia."
+   data-hi="मेसोपोटामिया में प्रयुक्त कील के आकार वाली लेखन प्रणाली।">A wedge-shaped writing system used in Mesopotamia.</span>
+  </div>
+  <div class="topic">
+   <strong data-en="Clay tablets" data-hi="मिट्टी की पट्टिकाएँ">Clay tablets</strong>
+   <span data-en="A common surface for writing." data-hi="लेखन के लिए इस्तेमाल होने वाली सामान्य सतह।">A common surface for writing.</span>
+  </div>
+ </div>
+
+ <h3 data-en="Uses of writing" data-hi="लेखन के उपयोग">Uses of writing</h3>
+ <ul>
+  <li data-en="Keeping records of goods and trade." data-hi="वस्तुओं और व्यापार का रिकॉर्ड रखना।">Keeping records of goods and trade.</li>
+  <li data-en="Managing taxes and resources." data-hi="कर और संसाधनों का प्रबंधन।">Managing taxes and resources.</li>
+  <li data-en="Recording laws and official decisions." data-hi="कानूनों और सरकारी निर्णयों का रिकॉर्ड।">Recording laws and official decisions.</li>
+  <li data-en="Preserving stories, literature and knowledge." data-hi="कहानियों, साहित्य और ज्ञान को सुरक्षित रखना।">Preserving stories, literature and knowledge.</li>
+ </ul>
+
+ <div class="note">
+  <strong data-en="Key Point" data-hi="मुख्य बिंदु">Key Point</strong>
+  <p data-en="Writing first became important for practical record-keeping, and over time it was also used for literature, communication and cultural memory."
+  data-hi="लेखन शुरुआत में व्यावहारिक रिकॉर्ड रखने के लिए महत्वपूर्ण बना और समय के साथ इसका उपयोग साहित्य, संचार और सांस्कृतिक स्मृति के लिए भी होने लगा।">
+  Writing first became important for practical record-keeping, and over time it was also used for literature, communication and cultural memory.
+  </p>
+ </div>
+</section>
+
+<section class="card">
+ <h2 data-en="6. Literature and the Epic of Gilgamesh" data-hi="6. साहित्य और गिलगमेश का महाकाव्य">6. Literature and the Epic of Gilgamesh</h2>
+
+ <p data-en="Mesopotamian scribes recorded literary works on clay tablets. The Epic of Gilgamesh is one of the best-known literary works from ancient Mesopotamia."
+ data-hi="मेसोपोटामिया के लेखकों ने मिट्टी की पट्टिकाओं पर साहित्यिक रचनाएँ लिखीं। गिलगमेश का महाकाव्य प्राचीन मेसोपोटामिया की सबसे प्रसिद्ध साहित्यिक रचनाओं में से एक है।">
+ Mesopotamian scribes recorded literary works on clay tablets. The Epic of Gilgamesh is one of the best-known literary works from ancient Mesopotamia.
+ </p>
+
+ <p data-en="The story explores themes such as friendship, courage, power, loss and the human search for lasting life."
+ data-hi="इस कहानी में मित्रता, साहस, शक्ति, दुख और अमर जीवन की मानवीय खोज जैसे विषयों को प्रस्तुत किया गया है।">
+ The story explores themes such as friendship, courage, power, loss and the human search for lasting life.
+ </p>
+</section>
+
+<section class="card">
+ <h2 data-en="7. Timeline of Mesopotamian Civilisation" data-hi="7. मेसोपोटामिया सभ्यता की समयरेखा">7. Timeline of Mesopotamian Civilisation</h2>
+ <p class="muted" data-en="Approximate historical periods. Dates are broad and may vary by region."
+ data-hi="ये अनुमानित ऐतिहासिक काल हैं। अलग-अलग क्षेत्रों के अनुसार तिथियों में अंतर हो सकता है।">
+ Approximate historical periods. Dates are broad and may vary by region.
+ </p>
+
+ <div class="timeline">
+  <div class="event">
+   <strong>c. 3500 BCE</strong>
+   <p data-en="Growth of early urban centres in southern Mesopotamia."
+   data-hi="दक्षिणी मेसोपोटामिया में प्रारंभिक शहरी केंद्रों का विकास।">Growth of early urban centres in southern Mesopotamia.</p>
+  </div>
+  <div class="event">
+   <strong>c. 3200 BCE</strong>
+   <p data-en="Early forms of writing developed in Mesopotamia."
+   data-hi="मेसोपोटामिया में लेखन के शुरुआती रूप विकसित हुए।">Early forms of writing developed in Mesopotamia.</p>
+  </div>
+  <div class="event">
+   <strong>c. 3rd millennium BCE</strong>
+   <p data-en="Sumerian city-states became important political and economic centres."
+   data-hi="सुमेर के नगर-राज्य महत्वपूर्ण राजनीतिक और आर्थिक केंद्र बने।">Sumerian city-states became important political and economic centres.</p>
+  </div>
+  <div class="event">
+   <strong>c. 2nd millennium BCE</strong>
+   <p data-en="Babylon became a major centre in Mesopotamia."
+   data-hi="बेबीलोन मेसोपोटामिया का एक प्रमुख केंद्र बना।">Babylon became a major centre in Mesopotamia.</p>
+  </div>
+ </div>
+</section>
+
+<section class="card">
+ <h2 data-en="📊 Conceptual Learning Chart" data-hi="📊 समझने के लिए चार्ट">📊 Conceptual Learning Chart</h2>
+ <p class="muted" data-en="A simplified learning diagram, not statistical data."
+ data-hi="यह समझने के लिए बनाया गया सरल चार्ट है, वास्तविक सांख्यिकीय आँकड़े नहीं।">
+ A simplified learning diagram, not statistical data.
+ </p>
+
+ <div class="bar-row">
+  <div class="bar-label"><span data-en="Agriculture" data-hi="कृषि">Agriculture</span><b>01</b></div>
+  <div class="bar"><div class="fill" style="width:100%"></div></div>
+ </div>
+ <div class="bar-row">
+  <div class="bar-label"><span data-en="Food surplus" data-hi="अतिरिक्त भोजन">Food surplus</span><b>02</b></div>
+  <div class="bar"><div class="fill" style="width:85%"></div></div>
+ </div>
+ <div class="bar-row">
+  <div class="bar-label"><span data-en="Specialised work" data-hi="विशेषीकृत कार्य">Specialised work</span><b>03</b></div>
+  <div class="bar"><div class="fill" style="width:70%"></div></div>
+ </div>
+ <div class="bar-row">
+  <div class="bar-label"><span data-en="Urban growth" data-hi="शहरी विकास">Urban growth</span><b>04</b></div>
+  <div class="bar"><div class="fill" style="width:55%"></div></div>
+ </div>
+ <div class="bar-row">
+  <div class="bar-label"><span data-en="Record keeping and writing" data-hi="रिकॉर्ड और लेखन">Record keeping and writing</span><b>05</b></div>
+  <div class="bar"><div class="fill" style="width:40%"></div></div>
+ </div>
+</section>
+
+<section class="card">
+ <h2 data-en="🧠 Quick Revision" data-hi="🧠 त्वरित पुनरावृत्ति">🧠 Quick Revision</h2>
+ <div class="table-wrap">
+ <table>
+  <tr><th data-en="Topic" data-hi="विषय">Topic</th><th data-en="Remember" data-hi="याद रखें">Remember</th></tr>
+  <tr><td>Mesopotamia</td><td data-en="Land between the Tigris and Euphrates" data-hi="टिगरिस और यूफ्रेटीस के बीच की भूमि">Land between the Tigris and Euphrates</td></tr>
+  <tr><td>Urbanisation</td><td data-en="Growth of cities and specialised occupations" data-hi="शहरों और विशेष व्यवसायों का विकास">Growth of cities and specialised occupations</td></tr>
+  <tr><td>Cuneiform</td><td data-en="Wedge-shaped writing system" data-hi="कीलाक्षर लेखन प्रणाली">Wedge-shaped writing system</td></tr>
+  <tr><td>Clay tablets</td><td data-en="Common writing material" data-hi="लेखन की सामान्य सामग्री">Common writing material</td></tr>
+  <tr><td>Gilgamesh</td><td data-en="Famous Mesopotamian epic" data-hi="प्रसिद्ध मेसोपोटामियाई महाकाव्य">Famous Mesopotamian epic</td></tr>
+ </table>
+ </div>
+</section>
+
+<section class="card">
+ <h2 data-en="✅ Chapter Completion" data-hi="✅ अध्याय की तैयारी">✅ Chapter Completion</h2>
+ <p data-en="Mark the topics you have revised."
+ data-hi="जिन विषयों का आपने दोहराव कर लिया है, उन्हें टिक करें।">
+ Mark the topics you have revised.
+ </p>
+ <label class="option"><input type="checkbox" class="done"> <span data-en="Mesopotamia and geography" data-hi="मेसोपोटामिया और भूगोल">Mesopotamia and geography</span></label>
+ <label class="option"><input type="checkbox" class="done"> <span data-en="Growth of cities" data-hi="शहरों का विकास">Growth of cities</span></label>
+ <label class="option"><input type="checkbox" class="done"> <span data-en="Temples and trade" data-hi="मंदिर और व्यापार">Temples and trade</span></label>
+ <label class="option"><input type="checkbox" class="done"> <span data-en="Writing and literature" data-hi="लेखन और साहित्य">Writing and literature</span></label>
+ <label class="option"><input type="checkbox" class="done"> <span data-en="Timeline and revision" data-hi="समयरेखा और पुनरावृत्ति">Timeline and revision</span></label>
+ <div class="progress"><div id="progressBar"></div></div>
+ <p id="progressText" class="muted">0% completed</p>
+</section>
+
+<section class="card" id="quiz">
+ <h2 data-en="📝 Practice Test – 20 MCQs" data-hi="📝 अभ्यास परीक्षा – 20 MCQ">📝 Practice Test – 20 MCQs</h2>
+ <p class="muted" data-en="Choose one answer for each question and check your score."
+ data-hi="हर प्रश्न का एक उत्तर चुनें और अपना स्कोर देखें।">
+ Choose one answer for each question and check your score.
+ </p>
+ <div id="questions"></div>
+ <button class="action" onclick="checkAnswers()" data-en="Check Answers" data-hi="उत्तर जाँचें">Check Answers</button>
+ <button class="action secondary" onclick="resetQuiz()" data-en="Try Again" data-hi="फिर से प्रयास करें">Try Again</button>
+ <h3 id="result"></h3>
+</section>
+
+<section class="card">
+ <h2 data-en="🎯 UPSC Connection" data-hi="🎯 UPSC से संबंध">🎯 UPSC Connection</h2>
+ <p data-en="This chapter helps build a foundation for understanding early urbanisation, the emergence of states, economic exchange, technology and the development of writing."
+ data-hi="यह अध्याय प्रारंभिक नगरीकरण, राज्यों के उदय, आर्थिक विनिमय, तकनीक और लेखन के विकास को समझने की नींव तैयार करता है।">
+ This chapter helps build a foundation for understanding early urbanisation, the emergence of states, economic exchange, technology and the development of writing.
+ </p>
+ <p><strong data-en="Useful for:" data-hi="उपयोगी विषय:">Useful for:</strong>
+ <span data-en="Ancient History, World History and early civilisations."
+ data-hi="प्राचीन इतिहास, विश्व इतिहास और प्रारंभिक सभ्यताएँ।">Ancient History, World History and early civilisations.</span></p>
+</section>
+
+</main>
+
+<footer>
+ 🇮🇳 UPSC Shiksha • Class 11 History • Chapter 1
+ <br>Learn • Revise • Practise
+</footer>
+
+<script>
+let hindi=false;
+
+function toggleLanguage(){
+ hindi=!hindi;
+ document.documentElement.lang=hindi?"hi":"en";
+ document.querySelectorAll("[data-en]").forEach(el=>{
+  el.textContent=hindi?el.dataset.hi:el.dataset.en;
+ });
+ document.getElementById("langBtn").textContent=hindi?"English":"हिंदी";
+ document.getElementById("mainTitle").textContent=
+ hindi?"लेखन कला और शहरी जीवन":"Writing and City Life";
+ document.getElementById("heroDesc").textContent=hindi?
+ "प्राचीन मेसोपोटामिया में शहरों, लेखन, व्यापार और सभ्यता के विकास को समझें।":
+ "Explore the emergence of cities, writing, trade and civilisation in ancient Mesopotamia.";
+ document.getElementById("eyebrow").textContent=hindi?
+ "कक्षा 11 • इतिहास • अध्याय 1":"CLASS 11 • HISTORY • CHAPTER 1";
+ document.getElementById("s1").textContent=hindi?"अध्याय":"Chapter";
+ document.getElementById("s2").textContent=hindi?"अभ्यास प्रश्न":"Practice MCQs";
+ document.getElementById("s3").textContent=hindi?"भाषाएँ":"Languages";
+ renderQuiz();
+}
+
+function toggleDark(){
+ document.body.classList.toggle("dark");
+}
+
+const quiz=[
+{
+ q:"Mesopotamia was located between which two rivers?",
+ h:"मेसोपोटामिया किन दो नदियों के बीच स्थित था?",
+ o:["Nile and Amazon","Tigris and Euphrates","Indus and Ganga","Danube and Rhine"],
+ a:1,e:"Mesopotamia means the land between the Tigris and Euphrates."
+},
+{
+ q:"Which modern country contains much of ancient Mesopotamia?",
+ h:"प्राचीन मेसोपोटामिया का बड़ा भाग आज किस देश में है?",
+ o:["India","Iraq","China","Egypt"],
+ a:1,e:"Much of ancient Mesopotamia lies in present-day Iraq."
+},
+{
+ q:"What does urbanisation mean?",
+ h:"नगरीकरण का क्या अर्थ है?",
+ o:["Growth of cities","Only farming","Forest expansion","Sea travel"],
+ a:0,e:"Urbanisation refers to the growth and development of towns and cities."
+},
+{
+ q:"Which writing system was used in Mesopotamia?",
+ h:"मेसोपोटामिया में कौन-सी लेखन प्रणाली प्रयोग होती थी?",
+ o:["Devanagari","Cuneiform","Roman","Brahmi"],
+ a:1,e:"Cuneiform was a wedge-shaped writing system."
+},
+{
+ q:"What was a common writing surface?",
+ h:"लेखन के लिए सामान्य सतह क्या थी?",
+ o:["Plastic sheets","Clay tablets","Paper notebooks","Glass plates"],
+ a:1,e:"Clay tablets were widely used for writing."
+},
+{
+ q:"Which rivers supported Mesopotamian agriculture?",
+ h:"मेसोपोटामिया की कृषि को किन नदियों ने सहारा दिया?",
+ o:["Tigris and Euphrates","Nile and Congo","Ganga and Yamuna","Amazon and Orinoco"],
+ a:0,e:"The Tigris and Euphrates were central to the region."
+},
+{
+ q:"Why was long-distance trade important?",
+ h:"दूर-दराज का व्यापार क्यों महत्वपूर्ण था?",
+ o:["To obtain scarce materials","To stop farming","To avoid cities","To end writing"],
+ a:0,e:"Trade brought resources that were not available locally."
+},
+{
+ q:"Which was an important institution in Mesopotamian cities?",
+ h:"मेसोपोटामिया के शहरों में कौन-सी संस्था महत्वपूर्ण थी?",
+ o:["Temple","Modern parliament","Railway station","Factory union"],
+ a:0,e:"Temples were important religious and economic institutions."
+},
+{
+ q:"What helped support specialised occupations?",
+ h:"विशेष व्यवसायों को किस चीज ने बढ़ावा दिया?",
+ o:["Food surplus","Lack of agriculture","No trade","No settlements"],
+ a:0,e:"Food surpluses allowed some people to take up other occupations."
+},
+{
+ q:"The Epic of Gilgamesh belongs to which civilisation?",
+ h:"गिलगमेश का महाकाव्य किस सभ्यता से संबंधित है?",
+ o:["Mesopotamian","Mayan","Roman","Aztec"],
+ a:0,e:"It is a famous literary work from ancient Mesopotamia."
+},
+{
+ q:"What is cuneiform associated with?",
+ h:"कीलाक्षर लिपि किससे संबंधित है?",
+ o:["Wedge-shaped signs","Alphabetic printing","Digital symbols","Stone paintings only"],
+ a:0,e:"Cuneiform signs were made with wedge-shaped impressions."
+},
+{
+ q:"Which activity connected Mesopotamia to distant regions?",
+ h:"किस गतिविधि ने मेसोपोटामिया को दूर के क्षेत्रों से जोड़ा?",
+ o:["Trade","Isolation","Deforestation","Fishing only"],
+ a:0,e:"Trade connected Mesopotamian cities with distant regions."
+},
+{
+ q:"What could writing help administrators do?",
+ h:"लेखन से प्रशासकों को क्या करने में सहायता मिलती थी?",
+ o:["Keep records","Stop communication","Remove all markets","Prevent farming"],
+ a:0,e:"Writing helped maintain records of goods, transactions and decisions."
+},
+{
+ q:"Which of these was a major river of Mesopotamia?",
+ h:"इनमें से कौन मेसोपोटामिया की प्रमुख नदी थी?",
+ o:["Euphrates","Thames","Mississippi","Volga"],
+ a:0,e:"The Euphrates was one of its two major rivers."
+},
+{
+ q:"What is a city-state?",
+ h:"नगर-राज्य क्या होता है?",
+ o:["A city with its surrounding territory as a political unit","A group of villages without organisation","A modern country union","A trading ship"],
+ a:0,e:"A city-state was a city and its surrounding territory functioning as a political unit."
+},
+{
+ q:"Why did people need writing as cities grew?",
+ h:"शहरों के बढ़ने पर लोगों को लेखन की जरूरत क्यों हुई?",
+ o:["For records and administration","Only for decoration","To replace farming","To stop trade"],
+ a:0,e:"More complex activities created a need for records and administration."
+},
+{
+ q:"Which resource was relatively scarce in Mesopotamia?",
+ h:"मेसोपोटामिया में कौन-सा संसाधन अपेक्षाकृत कम उपलब्ध था?",
+ o:["Timber","Alluvial soil","River water","Agricultural land"],
+ a:0,e:"Timber was among the materials obtained through trade."
+},
+{
+ q:"What was one role of temples?",
+ h:"मंदिरों की एक भूमिका क्या थी?",
+ o:["Religious ceremonies","Operating modern airports","Printing newspapers","Running railways"],
+ a:0,e:"Temples served as centres of worship and other organised activities."
+},
+{
+ q:"Which period saw the growth of early urban centres in southern Mesopotamia?",
+ h:"दक्षिणी मेसोपोटामिया में प्रारंभिक शहरी केंद्रों का विकास किस काल में हुआ?",
+ o:["Around 3500 BCE","Around 1500 CE","Around 1900 CE","Around 2000 CE"],
+ a:0,e:"Early urban centres grew around the middle of the fourth millennium BCE."
+},
+{
+ q:"Writing later became useful for which purpose?",
+ h:"बाद में लेखन किस कार्य के लिए भी उपयोगी बना?",
+ o:["Literature and preserving knowledge","Only building houses","Stopping exchange","Avoiding communication"],
+ a:0,e:"Writing was used for literature, communication and cultural memory."
+}
+];
+
+function renderQuiz(){
+ const box=document.getElementById("questions");
+ box.innerHTML="";
+ quiz.forEach((q,i)=>{
+  let html=`<div class="question"><p>${i+1}. ${hindi?q.h:q.q}</p>`;
+  q.o.forEach((op,j)=>{
+   html+=`<label class="option"><input type="radio" name="q${i}" value="${j}"> ${op}</label>`;
+  });
+  html+=`<div class="feedback" id="feedback${i}"></div></div>`;
+  box.innerHTML+=html;
+ });
+ document.getElementById("result").textContent="";
+}
+
+function checkAnswers(){
+ let score=0,answered=0;
+ quiz.forEach((q,i)=>{
+  const selected=document.querySelector(`input[name="q${i}"]:checked`);
+  const feedback=document.getElementById("feedback"+i);
+  if(selected){
+   answered++;
+   if(Number(selected.value)===q.a){
+    score++;
+    feedback.className="feedback correct";
+    feedback.textContent=hindi?"सही उत्तर! ":"Correct! "+q.e;
+   }else{
+    feedback.className="feedback wrong";
+    feedback.textContent=(hindi?"गलत। सही उत्तर: ":"Incorrect. Correct answer: ")+q.o[q.a]+". "+q.e;
+   }
+  }else{
+   feedback.className="feedback wrong";
+   feedback.textContent=hindi?"उत्तर नहीं चुना गया।":"Not answered.";
+  }
+ });
+ document.getElementById("result").textContent=
+ (hindi?"आपका स्कोर: ":"Your Score: ")+score+"/20 ("+answered+" "+(hindi?"प्रयास किए":"attempted")+")";
+}
+
+function resetQuiz(){
+ renderQuiz();
+ window.scrollTo({top:document.getElementById("quiz").offsetTop-15,behavior:"smooth"});
+}
+
+function updateProgress(){
+ const checks=document.querySelectorAll(".done");
+ let count=[...checks].filter(c=>c.checked).length;
+ let percent=Math.round(count/checks.length*100);
+ document.getElementById("progressBar").style.width=percent+"%";
+ document.getElementById("progressText").textContent=
+ hindi?percent+"% पूरा हुआ":percent+"% completed";
+}
+
+document.querySelectorAll(".done").forEach(c=>c.addEventListener("change",updateProgress));
+renderQuiz();
+</script>
+
+</body>
+</html>
