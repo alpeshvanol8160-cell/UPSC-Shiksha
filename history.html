@@ -4,535 +4,551 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>History | UPSC Shiksha</title>
+<title>History Class 6–12 | UPSC Shiksha</title>
+<meta name="description" content="NCERT History learning and practice for Classes 6 to 12.">
+
 <style>
 :root{
-  --bg:#f3f6fb;--card:#ffffff;--text:#172033;
-  --muted:#64748b;--primary:#174ea6;--accent:#f0a500;
-  --border:#dce3ed;--soft:#e8efff;
+--bg:#f3f6fb;--card:#fff;--text:#172033;
+--muted:#64748b;--primary:#174ea6;
+--soft:#e8efff;--border:#dce3ed;--green:#159765;
 }
 body.dark{
-  --bg:#101827;--card:#1b293b;--text:#edf3ff;
-  --muted:#b3c0d3;--primary:#79aaff;--accent:#ffc34d;
-  --border:#35445a;--soft:#263b5d;
+--bg:#101827;--card:#1b293b;--text:#edf3ff;
+--muted:#b3c0d3;--primary:#79aaff;
+--soft:#263b5d;--border:#35445a;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
-  margin:0;background:var(--bg);color:var(--text);
-  font-family:Arial,sans-serif;line-height:1.6;
-  transition:.2s;
+margin:0;background:var(--bg);color:var(--text);
+font-family:Arial,sans-serif;line-height:1.6;
 }
 header{
-  background:var(--card);border-bottom:1px solid var(--border);
-  position:sticky;top:0;z-index:10;
+position:sticky;top:0;z-index:10;
+background:var(--card);border-bottom:1px solid var(--border);
 }
 .nav{
-  max-width:1100px;margin:auto;padding:12px 16px;
-  display:flex;align-items:center;justify-content:space-between;
-  flex-wrap:wrap;gap:10px;
+max-width:1100px;margin:auto;padding:12px 16px;
+display:flex;justify-content:space-between;
+align-items:center;flex-wrap:wrap;gap:10px;
 }
 .logo{font-size:21px;font-weight:bold;color:var(--primary)}
-.controls{display:flex;gap:8px;flex-wrap:wrap}
+.controls{display:flex;gap:8px}
 button,.btn{
-  border:0;border-radius:8px;padding:10px 14px;
-  background:var(--primary);color:white;font-weight:bold;
-  cursor:pointer;text-decoration:none;display:inline-block;
+border:0;border-radius:8px;padding:10px 14px;
+background:var(--primary);color:white;
+font-weight:bold;cursor:pointer;text-decoration:none;
+display:inline-block;
 }
-button.secondary,.btn.secondary{
-  background:var(--soft);color:var(--text);
-  border:1px solid var(--border);
-}
+.secondary{background:var(--soft);color:var(--text);
+border:1px solid var(--border)}
 nav{
-  max-width:1100px;margin:auto;padding:0 16px 12px;
-  display:flex;gap:16px;overflow-x:auto;
+max-width:1100px;margin:auto;padding:0 16px 12px;
+display:flex;gap:17px;overflow-x:auto;
 }
-nav a{color:var(--text);text-decoration:none;white-space:nowrap}
-nav a:hover{color:var(--primary)}
+nav a{white-space:nowrap;text-decoration:none;color:var(--text)}
 .hero{
-  padding:55px 18px;text-align:center;
-  background:linear-gradient(130deg,#102e59,#1d5ca6);
-  color:white;
+text-align:center;padding:48px 16px;
+background:linear-gradient(130deg,#102e59,#1d5ca6);
+color:white;
 }
-.hero h1{font-size:clamp(30px,6vw,48px);margin:0 0 10px}
-.hero p{max-width:650px;margin:0 auto 20px;color:#e2ecff}
-.container{max-width:1100px;margin:auto;padding:22px 16px}
+.hero h1{font-size:clamp(30px,6vw,46px);margin:0}
+.hero p{max-width:650px;margin:12px auto 20px;color:#e2ecff}
+.container{max-width:1100px;margin:auto;padding:20px 15px}
 h2{color:var(--primary);margin-top:30px}
-h3{margin-top:0}
+.card{
+background:var(--card);border:1px solid var(--border);
+border-radius:13px;padding:17px;margin-bottom:12px;
+}
 .muted{color:var(--muted)}
 .grid{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:15px;
+display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:14px;
 }
-.card{
-  background:var(--card);border:1px solid var(--border);
-  border-radius:13px;padding:18px;margin-bottom:12px;
-}
-.card p{color:var(--muted);margin-bottom:0}
 .searchbox{
-  width:100%;padding:14px;border:1px solid var(--border);
-  border-radius:10px;background:var(--card);color:var(--text);
-  font-size:16px;margin:10px 0 18px;
+width:100%;padding:14px;font-size:16px;
+border:1px solid var(--border);border-radius:10px;
+background:var(--card);color:var(--text);
+margin:10px 0 18px;
 }
-.chapter{
-  display:flex;justify-content:space-between;align-items:center;
-  gap:10px;flex-wrap:wrap;
-}
-.chapter a{color:var(--primary);font-weight:bold;text-decoration:none}
-.chapter label{font-size:13px;color:var(--muted)}
-.progress-track{
-  height:12px;background:var(--border);border-radius:20px;
-  overflow:hidden;margin:12px 0;
-}
-.progress-fill{
-  height:100%;width:0;background:#19a66a;transition:.3s;
+.class-title{
+display:flex;justify-content:space-between;
+align-items:center;gap:10px;flex-wrap:wrap;
 }
 .tag{
-  display:inline-block;background:var(--soft);color:var(--primary);
-  padding:4px 9px;border-radius:20px;font-size:12px;margin:3px;
+display:inline-block;padding:4px 9px;border-radius:20px;
+background:var(--soft);color:var(--primary);
+font-size:12px;margin:3px;
 }
-.timeline{border-left:3px solid var(--primary);padding-left:18px}
-.timeline div{margin:15px 0}
-.question{font-weight:bold}
-.answer{
-  display:none;margin-top:10px;padding:10px;
-  background:var(--soft);border-radius:8px;
+.tabs{
+display:flex;gap:8px;overflow-x:auto;
+border-bottom:1px solid var(--border);
+margin-bottom:15px;padding:5px 0 10px;
+}
+.tab{
+background:transparent;color:var(--muted);
+border-radius:0;border-bottom:3px solid transparent;
+white-space:nowrap;
+}
+.tab.active{
+color:var(--primary);border-bottom-color:#df6464;
+}
+.item{
+display:flex;justify-content:space-between;
+align-items:center;gap:12px;flex-wrap:wrap;
+}
+.item-main{flex:1;min-width:180px}
+.item-main h3{margin:5px 0}
+.item-main a{
+color:var(--text);font-weight:bold;
+text-decoration:none;
+}
+.item-main a:hover{color:var(--primary)}
+.item-main p{font-size:13px;color:var(--muted);margin:4px 0}
+.done{
+display:flex;align-items:center;gap:5px;
+font-size:13px;color:var(--green);
+}
+.done input{width:17px;height:17px;accent-color:var(--green)}
+.progress-track{
+height:12px;background:var(--border);
+border-radius:20px;overflow:hidden;margin:12px 0;
+}
+.progress-fill{
+height:100%;width:0;background:var(--green);
+transition:.3s;
 }
 footer{
-  background:var(--card);border-top:1px solid var(--border);
-  text-align:center;padding:25px;color:var(--muted);
+text-align:center;padding:25px;
+background:var(--card);border-top:1px solid var(--border);
+color:var(--muted);
 }
 #topBtn{
-  position:fixed;right:15px;bottom:15px;
-  border-radius:50%;width:45px;height:45px;padding:0;
-  font-size:20px;display:none;
+position:fixed;right:15px;bottom:15px;
+border-radius:50%;width:45px;height:45px;
+padding:0;font-size:20px;display:none;
 }
 .hidden{display:none!important}
+@media(max-width:600px){
+.hero{padding:38px 14px}
+.container{padding:15px 11px}
+.card{padding:14px}
+}
 </style>
 </head>
 
 <body>
 
 <header>
-  <div class="nav">
-    <div class="logo">🇮🇳 UPSC Shiksha</div>
-    <div class="controls">
-      <button class="secondary" onclick="toggleLanguage()" id="langBtn">हिंदी</button>
-      <button class="secondary" onclick="toggleDark()" id="darkBtn">🌙 Dark</button>
-    </div>
-  </div>
-  <nav>
-    <a href="index.html" data-en="Home" data-hi="होम">Home</a>
-    <a href="#class6" data-en="Class 6 NCERT" data-hi="कक्षा 6 NCERT">Class 6 NCERT</a>
-    <a href="#ancient" data-en="Ancient" data-hi="प्राचीन इतिहास">Ancient</a>
-    <a href="#medieval" data-en="Medieval" data-hi="मध्यकालीन">Medieval</a>
-    <a href="#modern" data-en="Modern" data-hi="आधुनिक इतिहास">Modern</a>
-    <a href="#mcq" data-en="Practice MCQ" data-hi="अभ्यास प्रश्न">Practice MCQ</a>
-  </nav>
+<div class="nav">
+<div class="logo">🇮🇳 UPSC Shiksha</div>
+<div class="controls">
+<button class="secondary" id="langBtn" onclick="toggleLanguage()">हिंदी</button>
+<button class="secondary" id="darkBtn" onclick="toggleDark()">🌙 Dark</button>
+</div>
+</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="#class6">Class 6</a>
+<a href="#class7">Class 7</a>
+<a href="#class8">Class 8</a>
+<a href="#class9">Class 9</a>
+<a href="#class10">Class 10</a>
+<a href="#class11">Class 11</a>
+<a href="#class12">Class 12</a>
+</nav>
 </header>
 
 <section class="hero">
-  <h1 data-en="UPSC History Preparation" data-hi="UPSC इतिहास की तैयारी">UPSC History Preparation</h1>
-  <p data-en="Understand India's past with NCERT, timelines, important events and practice questions."
-     data-hi="NCERT, समयरेखा, महत्वपूर्ण घटनाओं और अभ्यास प्रश्नों के साथ भारत के इतिहास को समझें।">
-     Understand India's past with NCERT, timelines, important events and practice questions.
-  </p>
-  <a class="btn" href="#class6" data-en="Start Learning" data-hi="पढ़ना शुरू करें">Start Learning</a>
+<h1>History Preparation – Class 6 to 12</h1>
+<p>Learn Indian History, World History, NCERT chapters and UPSC concepts.</p>
+<a href="#class6" class="btn">Start Learning</a>
 </section>
 
 <main class="container">
 
-  <h2 data-en="Search History Topics" data-hi="इतिहास के विषय खोजें">Search History Topics</h2>
-  <input class="searchbox" id="searchInput" type="search"
-    placeholder="Search chapters and topics..."
-    oninput="searchTopics()">
+<h2>🔎 Search History</h2>
+<input class="searchbox" id="searchInput"
+placeholder="Search class, chapter or topic..."
+oninput="searchTopics()">
 
-  <section class="card">
-    <h2 data-en="Your Learning Progress" data-hi="आपकी पढ़ाई की प्रगति">Your Learning Progress</h2>
-    <p id="progressText">0 of 12 chapters completed</p>
-    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
-    <p class="muted" data-en="Tick a chapter after completing it. Your progress is saved in this browser."
-       data-hi="अध्याय पूरा करने के बाद टिक करें। आपकी प्रगति इसी ब्राउज़र में सेव होगी।">
-       Tick a chapter after completing it. Your progress is saved in this browser.
-    </p>
-  </section>
+<section class="card">
+<h2>Your Learning Progress</h2>
+<p id="progressText">0 completed</p>
+<div class="progress-track">
+<div class="progress-fill" id="progressFill"></div>
+</div>
+<p class="muted">Your progress is saved in this browser.</p>
+</section>
 
-  <section id="class6" class="searchable">
-    <h2 data-en="Class 6 History – NCERT Chapters" data-hi="कक्षा 6 इतिहास – NCERT अध्याय">Class 6 History – NCERT Chapters</h2>
-    <p class="muted" data-en="Start with the basics. Study each chapter and mark it complete."
-       data-hi="बुनियादी जानकारी से शुरुआत करें। हर अध्याय पढ़ें और पूरा होने पर टिक करें।">
-       Start with the basics. Study each chapter and mark it complete.
-    </p>
+<div id="classes"></div>
 
-    <div class="grid" id="chapterGrid"></div>
-  </section>
+<section id="ancient" class="searchable">
+<h2>Ancient Indian History</h2>
+<div class="grid">
+<div class="card"><h3>Indus Valley Civilization</h3><p>Harappa, Mohenjo-daro, town planning and trade.</p></div>
+<div class="card"><h3>Vedic Period</h3><p>Society, economy, political institutions and literature.</p></div>
+<div class="card"><h3>Mauryan Empire</h3><p>Chandragupta Maurya, Ashoka and administration.</p></div>
+<div class="card"><h3>Gupta Period</h3><p>Science, mathematics, art and culture.</p></div>
+</div>
+</section>
 
-  <section id="ancient" class="searchable">
-    <h2 data-en="Ancient Indian History" data-hi="प्राचीन भारतीय इतिहास">Ancient Indian History</h2>
-    <div class="grid">
-      <article class="card">
-        <h3>Indus Valley Civilization</h3>
-        <p>Harappa, Mohenjo-daro, town planning, drainage system, trade and important archaeological findings.</p>
-        <span class="tag">Harappan</span><span class="tag">Urban Life</span>
-      </article>
-      <article class="card">
-        <h3>Vedic Period</h3>
-        <p>Early and Later Vedic society, economy, political institutions, literature and religious ideas.</p>
-        <span class="tag">Vedas</span><span class="tag">Society</span>
-      </article>
-      <article class="card">
-        <h3>Mauryan Empire</h3>
-        <p>Chandragupta Maurya, Ashoka, administration, inscriptions and the spread of Dhamma.</p>
-        <span class="tag">Maurya</span><span class="tag">Ashoka</span>
-      </article>
-      <article class="card">
-        <h3>Gupta Period</h3>
-        <p>Political history, literature, science, mathematics, art and cultural developments.</p>
-        <span class="tag">Gupta</span><span class="tag">Culture</span>
-      </article>
-    </div>
-  </section>
+<section id="medieval" class="searchable">
+<h2>Medieval Indian History</h2>
+<div class="grid">
+<div class="card"><h3>Delhi Sultanate</h3><p>Dynasties, rulers, administration and architecture.</p></div>
+<div class="card"><h3>Mughal Empire</h3><p>Babur, Akbar and Mughal administration.</p></div>
+<div class="card"><h3>Vijayanagara Empire</h3><p>Political and cultural history.</p></div>
+<div class="card"><h3>Maratha History</h3><p>Shivaji and the rise of the Marathas.</p></div>
+</div>
+</section>
 
-  <section id="religion" class="searchable">
-    <h2>Religious and Philosophical Traditions</h2>
-    <div class="grid">
-      <article class="card">
-        <h3>Buddhism</h3>
-        <p>Life of Gautama Buddha, Four Noble Truths, Eightfold Path and Buddhist councils.</p>
-      </article>
-      <article class="card">
-        <h3>Jainism</h3>
-        <p>Mahavira, Triratna, Ahimsa and important principles of Jain philosophy.</p>
-      </article>
-      <article class="card">
-        <h3>Bhakti and Sufi Traditions</h3>
-        <p>Major saints, teachings, literature and their influence on Indian society.</p>
-      </article>
-    </div>
-  </section>
+<section id="modern" class="searchable">
+<h2>Modern Indian History</h2>
+<div class="grid">
+<div class="card"><h3>Arrival of Europeans</h3><p>European trading companies in India.</p></div>
+<div class="card"><h3>British Expansion</h3><p>Plassey, Buxar and colonial policies.</p></div>
+<div class="card"><h3>Revolt of 1857</h3><p>Causes, leaders and consequences.</p></div>
+<div class="card"><h3>Indian National Movement</h3><p>Congress, Gandhian movements and Independence.</p></div>
+</div>
+</section>
 
-  <section id="medieval" class="searchable">
-    <h2 data-en="Medieval Indian History" data-hi="मध्यकालीन भारतीय इतिहास">Medieval Indian History</h2>
-    <div class="grid">
-      <article class="card">
-        <h3>Delhi Sultanate</h3>
-        <p>Major dynasties, administration, economy, architecture and important rulers.</p>
-      </article>
-      <article class="card">
-        <h3>Mughal Empire</h3>
-        <p>Babur, Akbar, Jahangir, Shah Jahan, Aurangzeb and Mughal administration.</p>
-      </article>
-      <article class="card">
-        <h3>Vijayanagara Empire</h3>
-        <p>Political history, economy, temples, architecture and cultural contributions.</p>
-      </article>
-      <article class="card">
-        <h3>Maratha History</h3>
-        <p>Shivaji, administration, expansion and the role of the Marathas in Indian history.</p>
-      </article>
-    </div>
-  </section>
+<section id="mcq" class="searchable">
+<h2>History UPSC Practice MCQs</h2>
+<p class="muted">Select an answer and check your result.</p>
+<div id="quizArea"></div>
+</section>
 
-  <section id="modern" class="searchable">
-    <h2 data-en="Modern Indian History" data-hi="आधुनिक भारतीय इतिहास">Modern Indian History</h2>
-    <div class="grid">
-      <article class="card">
-        <h3>Arrival of Europeans</h3>
-        <p>Portuguese, Dutch, English and French trading companies in India.</p>
-      </article>
-      <article class="card">
-        <h3>British Expansion</h3>
-        <p>Battle of Plassey, Battle of Buxar, subsidiary alliance and British policies.</p>
-      </article>
-      <article class="card">
-        <h3>Revolt of 1857</h3>
-        <p>Causes, major centres, important leaders and consequences of the revolt.</p>
-      </article>
-      <article class="card">
-        <h3>Social and Religious Reform</h3>
-        <p>Brahmo Samaj, Arya Samaj, reformers, education and social change.</p>
-      </article>
-    </div>
-  </section>
-
-  <section id="revolt" class="searchable">
-    <h2>Revolt of 1857</h2>
-    <div class="card">
-      <p><b>Important topics:</b> Political causes, economic policies, social and religious concerns, military grievances, major centres and the results of the revolt.</p>
-      <p><b>Important names:</b> Rani Lakshmibai, Bahadur Shah Zafar, Nana Sahib, Tantia Tope and Begum Hazrat Mahal.</p>
-    </div>
-  </section>
-
-  <section id="freedom" class="searchable">
-    <h2>Indian National Movement</h2>
-    <div class="grid">
-      <article class="card">
-        <h3>Formation of INC</h3>
-        <p>Indian National Congress, 1885, early leaders and moderate politics.</p>
-      </article>
-      <article class="card">
-        <h3>Swadeshi Movement</h3>
-        <p>Partition of Bengal, 1905, boycott and national education.</p>
-      </article>
-      <article class="card">
-        <h3>Gandhian Movements</h3>
-        <p>Champaran, Kheda, Non-Cooperation, Civil Disobedience and Quit India Movement.</p>
-      </article>
-      <article class="card">
-        <h3>Independence</h3>
-        <p>Constitutional developments, Cabinet Mission, Partition and Independence in 1947.</p>
-      </article>
-    </div>
-  </section>
-
-  <section id="culture" class="searchable">
-    <h2>Art and Culture</h2>
-    <div class="grid">
-      <article class="card">
-        <h3>Architecture</h3>
-        <p>Stupas, temples, caves, Indo-Islamic architecture and important monuments.</p>
-      </article>
-      <article class="card">
-        <h3>Paintings</h3>
-        <p>Ajanta paintings, miniature traditions and regional schools of painting.</p>
-      </article>
-      <article class="card">
-        <h3>Literature</h3>
-        <p>Ancient texts, Sanskrit literature, Sangam literature and medieval writings.</p>
-      </article>
-    </div>
-  </section>
-
-  <section id="timeline" class="searchable">
-    <h2>Important Historical Timeline</h2>
-    <div class="card timeline">
-      <div><b>c. 2600–1900 BCE</b><br> Mature Harappan Civilization</div>
-      <div><b>c. 1500 BCE onward</b><br> Broad conventional dating for early Vedic period</div>
-      <div><b>6th century BCE</b><br> Rise of Buddhism and Jainism</div>
-      <div><b>c. 322 BCE</b><br> Beginning of Mauryan rule</div>
-      <div><b>c. 320 CE</b><br> Beginning of Gupta rule</div>
-      <div><b>1206 CE</b><br> Beginning of Delhi Sultanate</div>
-      <div><b>1526 CE</b><br> First Battle of Panipat and beginning of Mughal rule</div>
-      <div><b>1757 CE</b><br> Battle of Plassey</div>
-      <div><b>1857 CE</b><br> Revolt of 1857</div>
-      <div><b>1885 CE</b><br> Formation of Indian National Congress</div>
-      <div><b>1947 CE</b><br> Independence of India</div>
-    </div>
-  </section>
-
-  <section id="personalities" class="searchable">
-    <h2>Important Historical Personalities</h2>
-    <div class="grid">
-      <article class="card"><h3>Ashoka</h3><p>Mauryan ruler associated with inscriptions and the promotion of Dhamma.</p></article>
-      <article class="card"><h3>Akbar</h3><p>Mughal emperor known for administrative and political policies.</p></article>
-      <article class="card"><h3>Rani Lakshmibai</h3><p>Important leader associated with the Revolt of 1857.</p></article>
-      <article class="card"><h3>Mahatma Gandhi</h3><p>Leader of major mass movements during India's freedom struggle.</p></article>
-      <article class="card"><h3>Subhas Chandra Bose</h3><p>Leader associated with the Indian National Army.</p></article>
-      <article class="card"><h3>Dr. B. R. Ambedkar</h3><p>Chairman of the Drafting Committee of the Indian Constitution.</p></article>
-    </div>
-  </section>
-
-  <section id="preparation" class="searchable">
-    <h2>How to Prepare History for UPSC</h2>
-    <div class="card">
-      <ol>
-        <li>Start with NCERT books and understand the basic concepts.</li>
-        <li>Prepare short notes and timelines.</li>
-        <li>Connect historical events with their causes and consequences.</li>
-        <li>Revise important personalities, places and dates.</li>
-        <li>Practice previous year questions and mock tests.</li>
-      </ol>
-    </div>
-  </section>
-
-  <section id="mcq">
-    <h2>History Prelims Practice – MCQs</h2>
-    <p class="muted">Choose an option and check your answer.</p>
-    <div id="quizArea"></div>
-  </section>
-
-  <div class="card">
-    <h2>Continue Your UPSC Preparation</h2>
-    <div class="grid">
-      <a class="btn" href="polity.html">Polity</a>
-      <a class="btn" href="prelims.html">Prelims Practice</a>
-      <a class="btn" href="pyq.html">Previous Year Questions</a>
-      <a class="btn" href="mains.html">Mains Preparation</a>
-    </div>
-  </div>
+<section class="card">
+<h2>Continue Your UPSC Preparation</h2>
+<div class="grid">
+<a class="btn" href="polity.html">Polity</a>
+<a class="btn" href="prelims.html">Prelims Practice</a>
+<a class="btn" href="pyq.html">Previous Year Questions</a>
+<a class="btn" href="mains.html">Mains Preparation</a>
+</div>
+</section>
 
 </main>
 
 <footer>
-  <b>UPSC Shiksha</b>
-  <p>Learn • Revise • Practice • Succeed</p>
+<b>UPSC Shiksha</b>
+<p>Learn • Revise • Practice • Succeed</p>
 </footer>
 
 <button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 
 <script>
-const chapters = [
- "What, Where, How and When?",
- "On the Trail of the Earliest People",
- "In the Earliest Cities",
- "What Books and Burials Tell Us",
- "Kingdoms, Kings and an Early Republic",
- "New Questions and Ideas",
- "From a Kingdom to an Empire",
- "Ashoka, the Emperor Who Gave Up War",
- "Vital Villages and Thriving Towns",
- "Traders, Kings and Pilgrims",
- "Buildings, Paintings and Books",
- "New Empires and Kingdoms"
+const data = [
+{
+id:6,
+name:"Class 6",
+learn:[
+"Timeline and Sources of History",
+"India, That Is Bharat",
+"The Beginnings of Indian Civilisation",
+"India's Cultural Roots",
+"Unity in Diversity, or 'Many in the One'"
+],
+practice:10
+},
+{
+id:7,
+name:"Class 7",
+learn:[
+"New Beginnings: Cities and States",
+"The Rise of Empires",
+"The Age of Reorganisation",
+"The Gupta Era: An Age of Timeless Creativity",
+"How the Land Becomes Sacred"
+],
+practice:5
+},
+{
+id:8,
+name:"Class 8",
+learn:[
+"Reshaping India's Political Map",
+"The Rise of the Marathas",
+"The Colonial Era in India"
+],
+practice:3
+},
+{
+id:9,
+name:"Class 9",
+learn:[
+"Early Humans and Beginning of Civilisation",
+"State and Society (up to 1000 CE)",
+"Resistance and Resilience (1000–1700 CE)",
+"India and the World – I"
+],
+practice:5
+},
+{
+id:10,
+name:"Class 10",
+learn:[
+"The Rise of Nationalism in Europe",
+"Nationalism in India",
+"The Making of a Global World",
+"The Age of Industrialisation",
+"Print Culture and the Modern World"
+],
+practice:5
+},
+{
+id:11,
+name:"Class 11",
+learn:[
+"Early Societies",
+"Empires",
+"Changing Traditions",
+"The Three Orders",
+"Changing Cultural Traditions",
+"Towards Modernisation",
+"Paths to Modernisation"
+],
+practice:5
+},
+{
+id:12,
+name:"Class 12",
+learn:[
+"Bricks, Beads and Bones: The Harappan Civilisation",
+"Kings, Farmers and Towns",
+"Kinship, Caste and Class",
+"Thinkers, Beliefs and Buildings",
+"Through the Eyes of Travellers",
+"Bhakti-Sufi Traditions",
+"An Imperial Capital: Vijayanagara",
+"Peasants, Zamindars and the State",
+"Colonialism and the Countryside",
+"Rebels and the Raj",
+"Mahatma Gandhi and the Nationalist Movement",
+"Framing the Constitution"
+],
+practice:5
+}
 ];
 
-const chapterGrid = document.getElementById("chapterGrid");
+const root=document.getElementById("classes");
+let activeTabs={};
 
-chapters.forEach((chapter,index)=>{
-  const number=index+1;
-  const key="historyChapter"+number;
-  const done=localStorage.getItem(key)==="true";
-  const card=document.createElement("article");
-  card.className="card chapter searchable-chapter";
-  card.innerHTML=`
-    <div>
-      <span class="tag">Chapter ${number}</span>
-      <br>
-      <a href="history-class6-ch${number}.html">${chapter}</a>
-    </div>
-    <label>
-      <input type="checkbox" data-key="${key}" ${done?"checked":""}>
-      Completed
-    </label>
-  `;
-  chapterGrid.appendChild(card);
+function makeCard(cls,type,index,title){
+const key="upscHistory_"+cls.id+"_"+type+"_"+index;
+const checked=localStorage.getItem(key)==="true";
+let filename;
+
+if(type==="learn"){
+filename="history-class"+cls.id+"-ch"+(index+1)+".html";
+}else{
+filename="history-class"+cls.id+"-practice"+(index+1)+".html";
+}
+
+return `
+<article class="card item searchable-card"
+data-type="${type}">
+<div class="item-main">
+<span class="tag">${type==="learn"?"LEARN":"PRACTICE"} ${index+1}</span>
+<h3><a href="${filename}">${title}</a></h3>
+<p>${type==="learn"?"Chapter learning page":"Practice questions and revision"}</p>
+</div>
+<label class="done">
+<input type="checkbox" data-key="${key}" ${checked?"checked":""}>
+Done
+</label>
+</article>`;
+}
+
+function renderClasses(){
+data.forEach(cls=>{
+const section=document.createElement("section");
+section.className="class-section searchable";
+section.id="class"+cls.id;
+
+let html=`
+<div class="class-title">
+<div>
+<h2>${cls.name} History – NCERT</h2>
+<p class="muted">${cls.learn.length} Learn Chapters | ${cls.practice} Practice Items</p>
+</div>
+<span class="tag">NCERT</span>
+</div>
+
+<div class="tabs" data-class="${cls.id}">
+<button class="tab active" data-tab="all">All (${cls.learn.length+cls.practice})</button>
+<button class="tab" data-tab="learn">Learn (${cls.learn.length})</button>
+<button class="tab" data-tab="practice">Practice (${cls.practice})</button>
+</div>
+<div class="grid content-grid">`;
+
+cls.learn.forEach((title,i)=>{
+html+=makeCard(cls,"learn",i,title);
+});
+
+for(let i=0;i<cls.practice;i++){
+html+=makeCard(cls,"practice",i,"Practice Set "+(i+1));
+}
+
+html+="</div>";
+section.innerHTML=html;
+root.appendChild(section);
+});
+}
+
+renderClasses();
+
+document.querySelectorAll(".tabs").forEach(tabBar=>{
+tabBar.addEventListener("click",e=>{
+const btn=e.target.closest("button[data-tab]");
+if(!btn)return;
+
+const classId=tabBar.dataset.class;
+const selected=btn.dataset.tab;
+
+tabBar.querySelectorAll("button").forEach(b=>b.classList.remove("active"));
+btn.classList.add("active");
+
+const section=document.getElementById("class"+classId);
+section.querySelectorAll(".searchable-card").forEach(card=>{
+card.classList.toggle("hidden",
+selected!=="all" && card.dataset.type!==selected);
+});
+});
 });
 
 function updateProgress(){
-  const completed=chapters.filter((_,i)=>
-    localStorage.getItem("historyChapter"+(i+1))==="true"
-  ).length;
-  const percent=(completed/chapters.length)*100;
-  document.getElementById("progressFill").style.width=percent+"%";
-  document.getElementById("progressText").textContent=
-    completed+" of 12 chapters completed ("+Math.round(percent)+"%)";
+const boxes=[...document.querySelectorAll("[data-key]")];
+const total=boxes.length;
+const completed=boxes.filter(b=>b.checked).length;
+const percent=total?completed/total*100:0;
+
+document.getElementById("progressFill").style.width=percent+"%";
+document.getElementById("progressText").textContent=
+completed+" of "+total+" items completed ("+Math.round(percent)+"%)";
 }
 
-document.querySelectorAll("[data-key]").forEach(box=>{
-  box.addEventListener("change",()=>{
-    localStorage.setItem(box.dataset.key,box.checked);
-    updateProgress();
-  });
+document.addEventListener("change",e=>{
+if(e.target.matches("[data-key]")){
+localStorage.setItem(e.target.dataset.key,e.target.checked);
+updateProgress();
+}
 });
 updateProgress();
 
 function toggleDark(){
-  document.body.classList.toggle("dark");
-  localStorage.setItem("historyDarkMode",
-    document.body.classList.contains("dark")?"true":"false");
-  updateDarkButton();
+document.body.classList.toggle("dark");
+const dark=document.body.classList.contains("dark");
+localStorage.setItem("historyDarkMode",dark?"true":"false");
+updateDarkButton();
 }
 function updateDarkButton(){
-  document.getElementById("darkBtn").textContent=
-    document.body.classList.contains("dark")?"☀️ Light":"🌙 Dark";
+document.getElementById("darkBtn").textContent=
+document.body.classList.contains("dark")?"☀️ Light":"🌙 Dark";
 }
 if(localStorage.getItem("historyDarkMode")==="true"){
-  document.body.classList.add("dark");
+document.body.classList.add("dark");
 }
 updateDarkButton();
 
 let hindi=false;
 function toggleLanguage(){
-  hindi=!hindi;
-  document.querySelectorAll("[data-en][data-hi]").forEach(el=>{
-    el.textContent=hindi?el.dataset.hi:el.dataset.en;
-  });
-  document.getElementById("langBtn").textContent=hindi?"English":"हिंदी";
-  document.documentElement.lang=hindi?"hi":"en";
-  document.getElementById("searchInput").placeholder=
-    hindi?"अध्याय और विषय खोजें...":"Search chapters and topics...";
+hindi=!hindi;
+document.getElementById("langBtn").textContent=hindi?"English":"हिंदी";
+document.documentElement.lang=hindi?"hi":"en";
+document.querySelector(".hero h1").textContent=
+hindi?"कक्षा 6 से 12 तक इतिहास की तैयारी":"History Preparation – Class 6 to 12";
+document.querySelector(".hero p").textContent=
+hindi?"NCERT इतिहास पढ़ें, अभ्यास करें और UPSC की तैयारी करें।":
+"Learn Indian History, World History, NCERT chapters and UPSC concepts.";
+document.getElementById("searchInput").placeholder=
+hindi?"अध्याय और विषय खोजें...":"Search class, chapter or topic...";
 }
 
 function searchTopics(){
-  const query=document.getElementById("searchInput").value.toLowerCase().trim();
-  document.querySelectorAll(".searchable").forEach(section=>{
-    const text=section.innerText.toLowerCase();
-    section.classList.toggle("hidden",!text.includes(query));
-  });
-  document.querySelectorAll(".searchable-chapter").forEach(card=>{
-    card.classList.toggle("hidden",
-      !card.innerText.toLowerCase().includes(query));
-  });
+const q=document.getElementById("searchInput").value.toLowerCase().trim();
+
+document.querySelectorAll(".searchable").forEach(section=>{
+const text=section.innerText.toLowerCase();
+section.classList.toggle("hidden",!text.includes(q));
+});
+
+document.querySelectorAll(".searchable-card").forEach(card=>{
+if(!q)return;
+card.classList.toggle("hidden",
+!card.innerText.toLowerCase().includes(q));
+});
 }
 
 const questions=[
- {
-  q:"Which civilization is associated with Harappa and Mohenjo-daro?",
-  options:["Vedic Civilization","Indus Valley Civilization","Gupta Empire","Mauryan Empire"],
-  answer:1,
-  explanation:"Harappa and Mohenjo-daro were major cities of the Indus Valley Civilization."
- },
- {
-  q:"Who was the founder of the Mauryan Empire?",
-  options:["Ashoka","Chandragupta Maurya","Bindusara","Samudragupta"],
-  answer:1,
-  explanation:"Chandragupta Maurya established the Mauryan Empire around 322 BCE."
- },
- {
-  q:"In which year was the Indian National Congress founded?",
-  options:["1857","1885","1905","1942"],
-  answer:1,
-  explanation:"The Indian National Congress was founded in 1885."
- },
- {
-  q:"Who is associated with the Kalinga War and the promotion of Dhamma?",
-  options:["Akbar","Ashoka","Harsha","Shivaji"],
-  answer:1,
-  explanation:"Ashoka's inscriptions describe his remorse after the Kalinga War and his promotion of Dhamma."
- },
- {
-  q:"The Revolt of 1857 began at which place?",
-  options:["Delhi","Kanpur","Meerut","Lucknow"],
-  answer:2,
-  explanation:"The major uprising began at Meerut in May 1857."
- }
+{
+q:"Which civilization is associated with Harappa?",
+options:["Vedic","Indus Valley","Gupta","Mauryan"],
+a:1,
+why:"Harappa was a major city of the Indus Valley Civilization."
+},
+{
+q:"Who founded the Mauryan Empire?",
+options:["Ashoka","Chandragupta Maurya","Bindusara","Harsha"],
+a:1,
+why:"Chandragupta Maurya established the Mauryan Empire."
+},
+{
+q:"In which year was the Indian National Congress founded?",
+options:["1857","1885","1905","1942"],
+a:1,
+why:"The Indian National Congress was founded in 1885."
+},
+{
+q:"Who is associated with the Kalinga War?",
+options:["Akbar","Ashoka","Shivaji","Babur"],
+a:1,
+why:"Ashoka's inscriptions describe his response to the Kalinga War."
+},
+{
+q:"The Revolt of 1857 began at which place?",
+options:["Delhi","Kanpur","Meerut","Lucknow"],
+a:2,
+why:"The uprising began at Meerut in May 1857."
+}
 ];
 
-const quizArea=document.getElementById("quizArea");
+const quiz=document.getElementById("quizArea");
 
-questions.forEach((item,index)=>{
-  const card=document.createElement("div");
-  card.className="card";
-  const options=item.options.map((option,i)=>
-    `<label style="display:block;margin:8px 0">
-      <input type="radio" name="q${index}" value="${i}"> ${option}
-    </label>`
-  ).join("");
-  card.innerHTML=`
-    <p class="question">${index+1}. ${item.q}</p>
-    ${options}
-    <button type="button" class="checkAnswer">Check Answer</button>
-    <div class="answer"></div>
-  `;
-  card.querySelector(".checkAnswer").addEventListener("click",()=>{
-    const selected=card.querySelector(`input[name="q${index}"]:checked`);
-    const result=card.querySelector(".answer");
-    result.style.display="block";
-    if(!selected){
-      result.textContent="Please select an option first.";
-    }else if(Number(selected.value)===item.answer){
-      result.textContent="Correct! "+item.explanation;
-    }else{
-      result.textContent="Not quite. Correct answer: "+
-        item.options[item.answer]+". "+item.explanation;
-    }
-  });
-  quizArea.appendChild(card);
+questions.forEach((q,i)=>{
+const card=document.createElement("div");
+card.className="card";
+card.innerHTML=`
+<p><b>${i+1}. ${q.q}</b></p>
+${q.options.map((op,j)=>`
+<label style="display:block;margin:8px 0">
+<input type="radio" name="question${i}" value="${j}">
+${op}
+</label>`).join("")}
+<button type="button">Check Answer</button>
+<div class="answer"></div>`;
+
+card.querySelector("button").onclick=()=>{
+const selected=card.querySelector("input:checked");
+const result=card.querySelector(".answer");
+result.style.display="block";
+
+if(!selected){
+result.textContent="Please select an option.";
+}else if(Number(selected.value)===q.a){
+result.textContent="Correct! "+q.why;
+}else{
+result.textContent="Correct answer: "+q.options[q.a]+". "+q.why;
+}
+};
+quiz.appendChild(card);
 });
 
 window.addEventListener("scroll",()=>{
-  document.getElementById("topBtn").style.display=
-    window.scrollY>300?"block":"none";
+document.getElementById("topBtn").style.display=
+window.scrollY>300?"block":"none";
 });
 </script>
 
